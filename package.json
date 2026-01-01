@@ -1,6 +1,5 @@
 {
-  "name": "portal",
-  "version": "1.0.0",
+  "name": "portal-dashboard",
   "private": true,
   "scripts": {
     "dev": "vite",
@@ -9,8 +8,7 @@
   },
   "dependencies": {
     "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "lodash": "4.17.20"
+    "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "vite": "^5.0.0"
